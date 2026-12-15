@@ -27,7 +27,7 @@ public class MainMenu extends javax.swing.JFrame {
         "The Biased Hiring Bot",
         "A tech company's AI screening tool ranked male applicants higher than equally qualified female applicants.",
         "gender bias"
-        ):
+        );
         cases [2] = new MisinformationCase(
         "The Deepfake Politician",
         "A deepfake video of a candidate saying things they never said spread widely online during an election before being identified as fake.",
@@ -54,7 +54,9 @@ public class MainMenu extends javax.swing.JFrame {
         "Movie Theft"
         );
         cases[7] = new AlgorithmCase(
-        "The biased scholarship bot"
+        "The biased scholarship bot",
+        "An AI scholarship tool prioritized white students over minority students despite having identical grades and academic achievements.",
+        "Racial bias"
         );
     }
 
