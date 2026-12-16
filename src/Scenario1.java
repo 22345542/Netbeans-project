@@ -14,6 +14,10 @@ public class Scenario1 extends javax.swing.JFrame {
     /**
      * Creates new form Scenario1
      */
+    /**
+     * Constructs a new Scenario1 panel. Initializes GUI components and
+     * populates scenario labels with case details.
+     */
     public Scenario1() {
         initComponents();
         scenario1Label.setText(MainMenu.cases[0].getCaseTitle());
@@ -155,6 +159,12 @@ public class Scenario1 extends javax.swing.JFrame {
     }//GEN-LAST:event_jRadioButton1ActionPerformed
 
     private void jButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1ActionPerformed
+        /**
+         * Creates new frame and makes Scenario2 visible
+         * and then makes Scenario1 frame invisible
+         * 
+         * Also inputs results into system when Submit is pressed and moves to Scenario2
+         */
         new Scenario2().setVisible(true);
         this.setVisible(false);
         String ver0 = null;

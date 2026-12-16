@@ -14,6 +14,11 @@ public class Scenario8 extends javax.swing.JFrame {
     /**
      * Creates new form Scenario8
      */
+    
+    /**
+     * Constructs a new Scenario8 panel. Initializes GUI components and
+     * populates scenario labels with case details.
+     */
     public Scenario8() {
         initComponents();
         scenario8Label.setText(MainMenu.cases[7].getCaseTitle());
@@ -56,6 +61,7 @@ public class Scenario8 extends javax.swing.JFrame {
         Description8 = new javax.swing.JTextPane();
         jScrollPane2 = new javax.swing.JScrollPane();
         Reason8 = new javax.swing.JTextPane();
+        jButton3 = new javax.swing.JButton();
 
         jTextArea1.setColumns(20);
         jTextArea1.setRows(5);
@@ -107,6 +113,9 @@ public class Scenario8 extends javax.swing.JFrame {
 
         jScrollPane2.setViewportView(Reason8);
 
+        jButton3.setText("< Back");
+        jButton3.addActionListener(this::jButton3ActionPerformed);
+
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
@@ -133,7 +142,9 @@ public class Scenario8 extends javax.swing.JFrame {
                         .addGap(38, 38, 38)))
                 .addGap(19, 19, 19))
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
-                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                .addGap(30, 30, 30)
+                .addComponent(jButton3)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                 .addComponent(jButton2)
                 .addGap(33, 33, 33))
             .addGroup(layout.createSequentialGroup()
@@ -168,7 +179,9 @@ public class Scenario8 extends javax.swing.JFrame {
                 .addGap(18, 18, 18)
                 .addComponent(jScrollPane2, javax.swing.GroupLayout.PREFERRED_SIZE, 90, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                .addComponent(jButton2)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(jButton2)
+                    .addComponent(jButton3))
                 .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
 
@@ -184,15 +197,7 @@ public class Scenario8 extends javax.swing.JFrame {
     }//GEN-LAST:event_jTextField1ActionPerformed
 
     private void jButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1ActionPerformed
-        new Scenario2().setVisible(true);
-        this.setVisible(false);
-        String ver0 = null;
-        if(jRadioButton1.isSelected()){
-            ver0 = "Ethical";
-        }else if(jRadioButton2.isSelected()){
-            ver0 = "Unethical";
-        }
-        MainMenu.cases[0].verdict = new Verdict(MainMenu.cases[0].getCaseTitle(), ver0, Reason8.getText());
+        
     }//GEN-LAST:event_jButton1ActionPerformed
 
     private void jRadioButton3ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jRadioButton3ActionPerformed
@@ -200,9 +205,28 @@ public class Scenario8 extends javax.swing.JFrame {
     }//GEN-LAST:event_jRadioButton3ActionPerformed
 
     private void jButton2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton2ActionPerformed
+        /**
+         * Creates new frame and makes the Results frame visible
+         * and then makes Scenario8 frame invisible
+         * 
+         * Also inputs the final results into system when Submit is pressed and moves to Results page
+         */
         new Results().setVisible(true);
         this.setVisible(false);
     }//GEN-LAST:event_jButton2ActionPerformed
+
+    private void jButton3ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton3ActionPerformed
+        // TODO add your handling code here:
+        /**
+        * Makes Scenario7 visible and disposes of Scenario8 frame by making it
+        * show Scenario7
+        *
+        * Back space button
+        */
+        Scenario7 s7 = new Scenario7();
+        s7.setVisible(true);
+        this.dispose();
+    }//GEN-LAST:event_jButton3ActionPerformed
 
     /**
      * @param args the command line arguments
@@ -236,6 +260,7 @@ public class Scenario8 extends javax.swing.JFrame {
     private javax.swing.ButtonGroup buttonGroup1;
     private javax.swing.JButton jButton1;
     private javax.swing.JButton jButton2;
+    private javax.swing.JButton jButton3;
     private javax.swing.JLabel jLabel1;
     private javax.swing.JLabel jLabel2;
     private javax.swing.JLabel jLabel3;

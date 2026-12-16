@@ -14,6 +14,10 @@ public class Scenario4 extends javax.swing.JFrame {
     /**
      * Creates new form Scenario4
      */
+    /**
+     * Constructs a new Scenario4 panel. Initializes GUI components and
+     * populates scenario labels with case details.
+     */
     public Scenario4() {
         initComponents();
         scenario4Label.setText(MainMenu.cases[3].getCaseTitle());
@@ -44,6 +48,7 @@ public class Scenario4 extends javax.swing.JFrame {
         Description4 = new javax.swing.JTextPane();
         jScrollPane1 = new javax.swing.JScrollPane();
         Reason4 = new javax.swing.JTextPane();
+        jButton2 = new javax.swing.JButton();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
@@ -71,6 +76,9 @@ public class Scenario4 extends javax.swing.JFrame {
 
         jScrollPane1.setViewportView(Reason4);
 
+        jButton2.setText("< Back");
+        jButton2.addActionListener(this::jButton2ActionPerformed);
+
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
@@ -97,7 +105,9 @@ public class Scenario4 extends javax.swing.JFrame {
                         .addGap(34, 34, 34)))
                 .addGap(23, 23, 23))
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
-                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                .addGap(34, 34, 34)
+                .addComponent(jButton2)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                 .addComponent(jButton1)
                 .addGap(33, 33, 33))
             .addGroup(layout.createSequentialGroup()
@@ -132,7 +142,9 @@ public class Scenario4 extends javax.swing.JFrame {
                 .addGap(18, 18, 18)
                 .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, 90, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                .addComponent(jButton1)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(jButton1)
+                    .addComponent(jButton2))
                 .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
 
@@ -144,6 +156,12 @@ public class Scenario4 extends javax.swing.JFrame {
     }//GEN-LAST:event_jRadioButton1ActionPerformed
 
     private void jButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1ActionPerformed
+        /**
+         * Creates new frame and makes Scenario5 visible
+         * and then makes Scenario4 frame invisible
+         * 
+         * Also inputs results into system when Submit is pressed and moves to Scenario5
+         */
         new Scenario5().setVisible(true);
         this.setVisible(false);
         String ver0 = null;
@@ -154,6 +172,19 @@ public class Scenario4 extends javax.swing.JFrame {
         }
         MainMenu.cases[0].verdict = new Verdict(MainMenu.cases[0].getCaseTitle(), ver0, Reason4.getText());
     }//GEN-LAST:event_jButton1ActionPerformed
+
+    private void jButton2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton2ActionPerformed
+        // TODO add your handling code here:
+        /**
+         * Makes Scenario3 visible and disposes of Scenario4 frame by making it
+         * show Scenario3
+         * 
+         * Back space button
+         */
+        Scenario3 s3 = new Scenario3();
+        s3.setVisible(true);
+        this.dispose();
+    }//GEN-LAST:event_jButton2ActionPerformed
 
     /**
      * @param args the command line arguments
@@ -186,6 +217,7 @@ public class Scenario4 extends javax.swing.JFrame {
     private javax.swing.JTextPane Reason4;
     private javax.swing.ButtonGroup buttonGroup1;
     private javax.swing.JButton jButton1;
+    private javax.swing.JButton jButton2;
     private javax.swing.JLabel jLabel1;
     private javax.swing.JLabel jLabel2;
     private javax.swing.JLabel jLabel4;
