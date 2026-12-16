@@ -38,6 +38,7 @@ public class Scenario3 extends javax.swing.JFrame {
 
         jScrollPane1 = new javax.swing.JScrollPane();
         Description3 = new javax.swing.JTextArea();
+        buttonGroup1 = new javax.swing.ButtonGroup();
         jRadioButton1 = new javax.swing.JRadioButton();
         jRadioButton2 = new javax.swing.JRadioButton();
         jLabel4 = new javax.swing.JLabel();
@@ -58,9 +59,11 @@ public class Scenario3 extends javax.swing.JFrame {
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
+        buttonGroup1.add(jRadioButton1);
         jRadioButton1.setText("Ethical");
         jRadioButton1.addActionListener(this::jRadioButton1ActionPerformed);
 
+        buttonGroup1.add(jRadioButton2);
         jRadioButton2.setText("Unethical");
 
         jLabel4.setText("Reason:");
@@ -168,6 +171,13 @@ public class Scenario3 extends javax.swing.JFrame {
          */
         new Scenario4().setVisible(true);
         this.setVisible(false);
+        String ver0 = null;
+        if(jRadioButton1.isSelected()){
+            ver0 = "Ethical";
+        }else if(jRadioButton2.isSelected()){
+            ver0 = "Unethical";
+        }
+        MainMenu.cases[0].verdict = new Verdict(MainMenu.cases[0].getCaseTitle(), ver0, Reason3.getText());
     }//GEN-LAST:event_jButton1ActionPerformed
 
     private void jButton2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton2ActionPerformed
@@ -213,6 +223,7 @@ public class Scenario3 extends javax.swing.JFrame {
     private javax.swing.JTextArea Description3;
     private javax.swing.JTextPane Descriptions3;
     private javax.swing.JTextPane Reason3;
+    private javax.swing.ButtonGroup buttonGroup1;
     private javax.swing.JButton jButton1;
     private javax.swing.JButton jButton2;
     private javax.swing.JLabel jLabel1;

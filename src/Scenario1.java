@@ -37,6 +37,7 @@ public class Scenario1 extends javax.swing.JFrame {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
+        buttonGroup1 = new javax.swing.ButtonGroup();
         jRadioButton1 = new javax.swing.JRadioButton();
         jRadioButton2 = new javax.swing.JRadioButton();
         jLabel4 = new javax.swing.JLabel();
@@ -52,10 +53,13 @@ public class Scenario1 extends javax.swing.JFrame {
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
+        buttonGroup1.add(jRadioButton1);
         jRadioButton1.setText("Ethical");
         jRadioButton1.addActionListener(this::jRadioButton1ActionPerformed);
 
+        buttonGroup1.add(jRadioButton2);
         jRadioButton2.setText("Unethical");
+        jRadioButton2.addActionListener(this::jRadioButton2ActionPerformed);
 
         jLabel4.setText("Reason:");
 
@@ -151,6 +155,7 @@ public class Scenario1 extends javax.swing.JFrame {
 
     private void jRadioButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jRadioButton1ActionPerformed
         // TODO add your handling code here:
+        
     }//GEN-LAST:event_jRadioButton1ActionPerformed
 
     private void jButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1ActionPerformed
@@ -162,6 +167,13 @@ public class Scenario1 extends javax.swing.JFrame {
          */
         new Scenario2().setVisible(true);
         this.setVisible(false);
+        String ver0 = null;
+        if(jRadioButton1.isSelected()){
+            ver0 = "Ethical";
+        }else if(jRadioButton2.isSelected()){
+            ver0 = "Unethical";
+        }
+        MainMenu.cases[0].verdict = new Verdict(MainMenu.cases[0].getCaseTitle(), ver0, Reason1.getText());
     }//GEN-LAST:event_jButton1ActionPerformed
 
     private void Reason1PropertyChange(java.beans.PropertyChangeEvent evt) {//GEN-FIRST:event_Reason1PropertyChange
@@ -171,6 +183,11 @@ public class Scenario1 extends javax.swing.JFrame {
     private void Description1PropertyChange(java.beans.PropertyChangeEvent evt) {//GEN-FIRST:event_Description1PropertyChange
         // TODO add your handling code here:
     }//GEN-LAST:event_Description1PropertyChange
+
+    private void jRadioButton2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jRadioButton2ActionPerformed
+        // TODO add your handling code here:
+        
+    }//GEN-LAST:event_jRadioButton2ActionPerformed
 
     /**
      * @param args the command line arguments
@@ -201,6 +218,7 @@ public class Scenario1 extends javax.swing.JFrame {
     private javax.swing.JLabel Category1;
     private javax.swing.JTextPane Description1;
     private javax.swing.JTextPane Reason1;
+    private javax.swing.ButtonGroup buttonGroup1;
     private javax.swing.JButton jButton1;
     private javax.swing.JLabel jLabel1;
     private javax.swing.JLabel jLabel2;
