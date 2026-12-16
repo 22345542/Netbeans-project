@@ -43,8 +43,8 @@ public class Scenario8 extends javax.swing.JFrame {
         jLabel1 = new javax.swing.JLabel();
         jLabel2 = new javax.swing.JLabel();
         jLabel3 = new javax.swing.JLabel();
-        jRadioButton3 = new javax.swing.JRadioButton();
-        jRadioButton4 = new javax.swing.JRadioButton();
+        Ethical8 = new javax.swing.JRadioButton();
+        unEthical8 = new javax.swing.JRadioButton();
         jLabel6 = new javax.swing.JLabel();
         jButton2 = new javax.swing.JButton();
         scenario8Label = new javax.swing.JLabel();
@@ -82,10 +82,11 @@ public class Scenario8 extends javax.swing.JFrame {
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
-        jRadioButton3.setText("Ethical");
-        jRadioButton3.addActionListener(this::jRadioButton3ActionPerformed);
+        Ethical8.setText("Ethical");
+        Ethical8.addActionListener(this::Ethical8ActionPerformed);
 
-        jRadioButton4.setText("Unethical");
+        unEthical8.setText("Unethical");
+        unEthical8.addActionListener(this::unEthical8ActionPerformed);
 
         jLabel6.setText("Reason:");
 
@@ -124,9 +125,9 @@ public class Scenario8 extends javax.swing.JFrame {
                                     .addComponent(scenario8Label, javax.swing.GroupLayout.PREFERRED_SIZE, 196, javax.swing.GroupLayout.PREFERRED_SIZE)))))
                     .addGroup(layout.createSequentialGroup()
                         .addGap(42, 42, 42)
-                        .addComponent(jRadioButton3)
+                        .addComponent(Ethical8)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                        .addComponent(jRadioButton4)
+                        .addComponent(unEthical8)
                         .addGap(38, 38, 38)))
                 .addGap(19, 19, 19))
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
@@ -158,8 +159,8 @@ public class Scenario8 extends javax.swing.JFrame {
                 .addComponent(jScrollPane3, javax.swing.GroupLayout.PREFERRED_SIZE, 92, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(jRadioButton3)
-                    .addComponent(jRadioButton4))
+                    .addComponent(Ethical8)
+                    .addComponent(unEthical8))
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                 .addComponent(jLabel6)
                 .addGap(18, 18, 18)
@@ -181,18 +182,21 @@ public class Scenario8 extends javax.swing.JFrame {
     }//GEN-LAST:event_jTextField1ActionPerformed
 
     private void jButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1ActionPerformed
-        new Scenario2().setVisible(true);
-        this.setVisible(false);
+
     }//GEN-LAST:event_jButton1ActionPerformed
 
-    private void jRadioButton3ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jRadioButton3ActionPerformed
+    private void Ethical8ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_Ethical8ActionPerformed
         // TODO add your handling code here:
-    }//GEN-LAST:event_jRadioButton3ActionPerformed
+    }//GEN-LAST:event_Ethical8ActionPerformed
 
     private void jButton2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton2ActionPerformed
         new Results().setVisible(true);
         this.setVisible(false);
     }//GEN-LAST:event_jButton2ActionPerformed
+
+    private void unEthical8ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_unEthical8ActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_unEthical8ActionPerformed
 
     /**
      * @param args the command line arguments
@@ -222,6 +226,7 @@ public class Scenario8 extends javax.swing.JFrame {
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JLabel Category8;
     private javax.swing.JTextPane Description8;
+    private javax.swing.JRadioButton Ethical8;
     private javax.swing.JTextPane Reason8;
     private javax.swing.JButton jButton1;
     private javax.swing.JButton jButton2;
@@ -235,13 +240,12 @@ public class Scenario8 extends javax.swing.JFrame {
     private javax.swing.JLabel jLabel9;
     private javax.swing.JRadioButton jRadioButton1;
     private javax.swing.JRadioButton jRadioButton2;
-    private javax.swing.JRadioButton jRadioButton3;
-    private javax.swing.JRadioButton jRadioButton4;
     private javax.swing.JScrollPane jScrollPane1;
     private javax.swing.JScrollPane jScrollPane2;
     private javax.swing.JScrollPane jScrollPane3;
     private javax.swing.JTextArea jTextArea1;
     private javax.swing.JTextField jTextField1;
     private javax.swing.JLabel scenario8Label;
+    private javax.swing.JRadioButton unEthical8;
     // End of variables declaration//GEN-END:variables
 }

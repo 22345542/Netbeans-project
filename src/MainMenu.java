@@ -11,6 +11,8 @@ public class MainMenu extends javax.swing.JFrame {
     
     public static EthicsCase[] cases = new EthicsCase[8];
     
+    public int ethical = 0;
+    
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(MainMenu.class.getName());
 
     /**

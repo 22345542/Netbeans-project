@@ -1,3 +1,9 @@
+
+import javax.swing.JRadioButton;
+
+
+
+
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JFrame.java to edit this template
@@ -33,8 +39,8 @@ public class Scenario1 extends javax.swing.JFrame {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
-        jRadioButton1 = new javax.swing.JRadioButton();
-        jRadioButton2 = new javax.swing.JRadioButton();
+        Ethical1 = new javax.swing.JRadioButton();
+        unEthical1 = new javax.swing.JRadioButton();
         jLabel4 = new javax.swing.JLabel();
         jButton1 = new javax.swing.JButton();
         scenario1Label = new javax.swing.JLabel();
@@ -48,10 +54,10 @@ public class Scenario1 extends javax.swing.JFrame {
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
-        jRadioButton1.setText("Ethical");
-        jRadioButton1.addActionListener(this::jRadioButton1ActionPerformed);
+        Ethical1.setText("Ethical");
+        Ethical1.addActionListener(this::Ethical1ActionPerformed);
 
-        jRadioButton2.setText("Unethical");
+        unEthical1.setText("Unethical");
 
         jLabel4.setText("Reason:");
 
@@ -94,9 +100,9 @@ public class Scenario1 extends javax.swing.JFrame {
                                     .addComponent(scenario1Label, javax.swing.GroupLayout.DEFAULT_SIZE, 237, Short.MAX_VALUE)))))
                     .addGroup(layout.createSequentialGroup()
                         .addGap(42, 42, 42)
-                        .addComponent(jRadioButton1)
+                        .addComponent(Ethical1)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                        .addComponent(jRadioButton2)
+                        .addComponent(unEthical1)
                         .addGap(82, 82, 82)))
                 .addContainerGap())
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
@@ -126,8 +132,8 @@ public class Scenario1 extends javax.swing.JFrame {
                     .addComponent(Category1))
                 .addGap(122, 122, 122)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(jRadioButton1)
-                    .addComponent(jRadioButton2))
+                    .addComponent(Ethical1)
+                    .addComponent(unEthical1))
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                 .addComponent(jLabel4)
                 .addGap(16, 16, 16)
@@ -145,9 +151,9 @@ public class Scenario1 extends javax.swing.JFrame {
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
-    private void jRadioButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jRadioButton1ActionPerformed
+    private void Ethical1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_Ethical1ActionPerformed
         // TODO add your handling code here:
-    }//GEN-LAST:event_jRadioButton1ActionPerformed
+    }//GEN-LAST:event_Ethical1ActionPerformed
 
     private void jButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1ActionPerformed
         new Scenario2().setVisible(true);
@@ -190,15 +196,19 @@ public class Scenario1 extends javax.swing.JFrame {
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JLabel Category1;
     private javax.swing.JTextPane Description1;
+    private javax.swing.JRadioButton Ethical1;
     private javax.swing.JTextPane Reason1;
     private javax.swing.JButton jButton1;
     private javax.swing.JLabel jLabel1;
     private javax.swing.JLabel jLabel2;
     private javax.swing.JLabel jLabel4;
-    private javax.swing.JRadioButton jRadioButton1;
-    private javax.swing.JRadioButton jRadioButton2;
     private javax.swing.JScrollPane jScrollPane2;
     private javax.swing.JScrollPane jScrollPane3;
     private javax.swing.JLabel scenario1Label;
+    private javax.swing.JRadioButton unEthical1;
     // End of variables declaration//GEN-END:variables
+
+    private void setStudentVerdict(JRadioButton Ethical1) {
+        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
+    }
 }
