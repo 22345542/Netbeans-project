@@ -1,8 +1,4 @@
 
-import javax.swing.JRadioButton;
-
-
-
 
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
@@ -208,7 +204,5 @@ public class Scenario1 extends javax.swing.JFrame {
     private javax.swing.JRadioButton unEthical1;
     // End of variables declaration//GEN-END:variables
 
-    private void setStudentVerdict(JRadioButton Ethical1) {
-        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
-    }
+
 }
