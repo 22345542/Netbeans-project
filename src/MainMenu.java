@@ -7,8 +7,12 @@
  *
  * @author 343425575
  */
+        import java.io.File;
+        import java.util.Scanner;
+        import java.io.IOException;
 public class MainMenu extends javax.swing.JFrame {
     
+}
     public static EthicsCase[] cases = new EthicsCase[8];
     
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(MainMenu.class.getName());
@@ -16,8 +20,33 @@ public class MainMenu extends javax.swing.JFrame {
     /**
      * Creates new form MainMenu
      */
-    public MainMenu() {
-        initComponents();
+    
+        public MainMenu() {
+        
+   try {
+    Scanner fileInput = new Scanner(new File("EachEthicsCase"));
+    int i = 0;
+    while ( fileInput.hasNext () ) {
+        String output = fileInput.nextLine();
+        String [] info = output.split(",");
+    if(info[0].equals("Privacy")){
+        cases [i] = new PrivacyCase(info[1],info[2],info[3]);
+    } else if(info[0].equals("Algorithm")){
+        cases [i] = new AlgorithmCase(info[1],info[2],info[3]);
+    } else if(info[0].equals("Misinformation")){
+        cases [i] = new MisinformationCase(info[1],info[2],info[3]);
+    } else if (info[0].equals("Intellectual Property")){
+        cases [i] = new IntellectualPropertyCase(info[1],info[2],info[3]);
+    }
+        i++;   
+    } 
+    fileInput.close();
+    } catch ( IOException ioException ) {
+        System.err.println( "Java Exception: " + ioException);
+    }
+    
+ 
+    
         cases[0] = new PrivacyCase(
         "The Always-On Microphone",
         "A smart speaker company recorded household conversations even when the device was not activated. Employees reviewed the recordings.",
