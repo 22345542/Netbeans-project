@@ -213,6 +213,14 @@ public class Scenario8 extends javax.swing.JFrame {
          */
         new Results().setVisible(true);
         this.setVisible(false);
+        String ver0 = null;
+        if(jRadioButton3.isSelected()){
+            ver0 = "Ethical";
+        }else if(jRadioButton4.isSelected()){
+            ver0 = "Unethical";
+        }
+        MainMenu.cases[7].verdict = new Verdict(MainMenu.cases[7].getCaseTitle(), ver0, Reason8.getText());
+        
     }//GEN-LAST:event_jButton2ActionPerformed
 
     private void jButton3ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton3ActionPerformed
