@@ -164,7 +164,7 @@ public class Scenario2 extends javax.swing.JFrame {
         }else if(jRadioButton2.isSelected()){
             ver0 = "Unethical";
         }
-        MainMenu.cases[1].verdict = new Verdict(MainMenu.cases[0].getCaseTitle(), ver0, Reason2.getText());
+        MainMenu.cases[1].verdict = new Verdict(MainMenu.cases[1].getCaseTitle(), ver0, Reason2.getText());
     }//GEN-LAST:event_jButton1ActionPerformed
 
     private void jRadioButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jRadioButton1ActionPerformed

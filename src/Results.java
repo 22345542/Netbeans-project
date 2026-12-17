@@ -24,9 +24,32 @@ public class Results extends javax.swing.JFrame {
                 //add code here
                 int EthicNum = 0;
                 int UnethicNum = 0;
-                //for( studentVerdict ){
-                    
-                
+                for(int i = 0; i < MainMenu.cases.length ; i++){
+                    if(MainMenu.cases[i].verdict.getStudentVerdict().equals("Ethical")){
+                        EthicNum = EthicNum + 1;
+                    }
+                    else if(MainMenu.cases[i].verdict.getStudentVerdict().equals("Unethical")){
+                        UnethicNum = UnethicNum + 1;
+                    }
+                }
+                EthicCall.setText("" + EthicNum);
+                UnethicCall.setText("" + UnethicNum);
+                if(UnethicNum <= 2 && UnethicNum > 0){
+                    jLabel4.setText("Profile name: The Tech Optimist.");
+                    jLabel5.setText("Profile description: You see technology as largely a force for good. You tend to trust that companies and developers have good intentions.");
+                }
+                else if(UnethicNum <= 4 && UnethicNum > 2){
+                    jLabel4.setText("Profile name: The Cautious Realist.");
+                    jLabel5.setText("Profile description: You see both the benefits and dangers of technology. You believe progress is good, but needs rules and accountability.");
+                }
+                else if(UnethicNum <= 6 && UnethicNum > 4){
+                    jLabel4.setText("Profile name: The Critical Thinker.");
+                    jLabel5.setText("Profile description: You are skeptical of how technology is being used. You believe the tech industry needs serious reform to protect people.");
+                }
+                else if(UnethicNum <= 8 && UnethicNum > 6){
+                    jLabel4.setText("Profile name: The Ethics Watchdog.");
+                    jLabel5.setText("Profile description: You believe technology is causing more harm than good right now. You think strong laws and ethical standards are urgently needed.");
+                }
             }
         });
     }
@@ -41,19 +64,21 @@ public class Results extends javax.swing.JFrame {
     private void initComponents() {
 
         jLabel1 = new javax.swing.JLabel();
-        EthicNum = new javax.swing.JLabel();
-        UnethicNum = new javax.swing.JLabel();
+        EthicCall = new javax.swing.JLabel();
+        UnethicCall = new javax.swing.JLabel();
         jLabel2 = new javax.swing.JLabel();
         jLabel3 = new javax.swing.JLabel();
+        jLabel4 = new javax.swing.JLabel();
+        jLabel5 = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
         jLabel1.setFont(new java.awt.Font("Segoe UI", 0, 24)); // NOI18N
         jLabel1.setText("Results");
 
-        EthicNum.setFont(new java.awt.Font("Segoe UI", 0, 24)); // NOI18N
+        EthicCall.setFont(new java.awt.Font("Segoe UI", 0, 24)); // NOI18N
 
-        UnethicNum.setFont(new java.awt.Font("Segoe UI", 0, 24)); // NOI18N
+        UnethicCall.setFont(new java.awt.Font("Segoe UI", 0, 24)); // NOI18N
 
         jLabel2.setFont(new java.awt.Font("Segoe UI", 0, 24)); // NOI18N
         jLabel2.setText("Unethical");
@@ -61,10 +86,18 @@ public class Results extends javax.swing.JFrame {
         jLabel3.setFont(new java.awt.Font("Segoe UI", 0, 24)); // NOI18N
         jLabel3.setText("Ethical");
 
+        jLabel4.setText("jLabel4");
+
+        jLabel5.setText("jLabel5");
+
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
+                .addGap(0, 0, Short.MAX_VALUE)
+                .addComponent(UnethicCall)
+                .addGap(96, 96, 96))
             .addGroup(layout.createSequentialGroup()
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addGroup(layout.createSequentialGroup()
@@ -77,28 +110,33 @@ public class Results extends javax.swing.JFrame {
                                 .addComponent(jLabel3)
                                 .addGap(67, 67, 67)
                                 .addComponent(jLabel2))
-                            .addComponent(EthicNum))))
+                            .addComponent(EthicCall)))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(174, 174, 174)
+                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addComponent(jLabel5)
+                            .addComponent(jLabel4))))
                 .addContainerGap(77, Short.MAX_VALUE))
-            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
-                .addGap(0, 0, Short.MAX_VALUE)
-                .addComponent(UnethicNum)
-                .addGap(96, 96, 96))
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(layout.createSequentialGroup()
                 .addGap(27, 27, 27)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
-                    .addComponent(UnethicNum)
+                    .addComponent(UnethicCall)
                     .addGroup(layout.createSequentialGroup()
                         .addComponent(jLabel1)
                         .addGap(45, 45, 45)
-                        .addComponent(EthicNum)))
+                        .addComponent(EthicCall)))
                 .addGap(66, 66, 66)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                     .addComponent(jLabel2)
                     .addComponent(jLabel3))
-                .addContainerGap(98, Short.MAX_VALUE))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(jLabel4)
+                .addGap(18, 18, 18)
+                .addComponent(jLabel5)
+                .addContainerGap(42, Short.MAX_VALUE))
         );
 
         pack();
@@ -130,10 +168,12 @@ public class Results extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
-    private javax.swing.JLabel EthicNum;
-    private javax.swing.JLabel UnethicNum;
+    private javax.swing.JLabel EthicCall;
+    private javax.swing.JLabel UnethicCall;
     private javax.swing.JLabel jLabel1;
     private javax.swing.JLabel jLabel2;
     private javax.swing.JLabel jLabel3;
+    private javax.swing.JLabel jLabel4;
+    private javax.swing.JLabel jLabel5;
     // End of variables declaration//GEN-END:variables
 }

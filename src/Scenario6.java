@@ -172,7 +172,7 @@ public class Scenario6 extends javax.swing.JFrame {
         }else if(jRadioButton2.isSelected()){
             ver0 = "Unethical";
         }
-        MainMenu.cases[0].verdict = new Verdict(MainMenu.cases[0].getCaseTitle(), ver0, Reason6.getText());
+        MainMenu.cases[5].verdict = new Verdict(MainMenu.cases[5].getCaseTitle(), ver0, Reason6.getText());
     }//GEN-LAST:event_jButton1ActionPerformed
 
     private void jButton2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton2ActionPerformed
