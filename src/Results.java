@@ -19,30 +19,68 @@ public class Results extends javax.swing.JFrame {
     public Results() {
         initComponents();
         addWindowListener(new WindowAdapter() {
+            /**
+            * Event handler that executes when the window becomes active.
+            * 
+            * <p>This method loops through all case verdicts stored in the application's 
+            * main menu, counts how many were marked as "Ethical" versus "Unethical", updates 
+            * the corresponding GUI labels, and displays a user profile description based 
+            * on the total number of unethical responses.</p>
+            *
+            * @param e the {@link WindowEvent} object triggered when the window gains focus
+            */
             @Override
             public void windowActivated(WindowEvent e) {
-                //add code here
+                /** Initialize counters to track the total number of ethical and unethical responses
+                 */
+                
                 int EthicNum = 0;
                 int UnethicNum = 0;
+                /** Loop through all case studies stored in the cases array
+                 */
                 for(int i = 0; i < MainMenu.cases.length ; i++){
+                    /** Check if the student's verdict matches "Ethical" using .equals() for String comparison
+                     * 
+                     */
                     if(MainMenu.cases[i].verdict.getStudentVerdict().equals("Ethical")){
                         EthicNum = EthicNum + 1;
                     }
+                    /**Check if the student's verdict matches "Unethical"
+                     * 
+                     */
                     else if(MainMenu.cases[i].verdict.getStudentVerdict().equals("Unethical")){
                         UnethicNum = UnethicNum + 1;
                     }
                 }
+                /**Update the GUI labels to display the calculated totals to the screen
+                 * 
+                 */
                 EthicCall.setText("" + EthicNum);
                 UnethicCall.setText("" + UnethicNum);
+                /**Determine user profile based on the total number of unethical choices made
+                 * 
+                 */
+                /**Profile 1: 1 to 2 unethical choices
+                 * 
+                 */
                 if(UnethicNum <= 2 && UnethicNum > 0){
                     jTextArea1.setText("Profile name: The Tech Optimist.\n" + "Profile description: You see technology as largely a force for good. You tend to trust that companies and developers have good intentions.");
                 }
+                /**Profile 2: 3 to 4 unethical choices
+                 * 
+                 */
                 else if(UnethicNum <= 4 && UnethicNum > 2){
                     jTextArea1.setText("Profile name: The Cautious Realist.\n" + "Profile description: You see both the benefits and dangers of technology. You believe progress is good, but needs rules and accountability.");
                 }
+                /**Profile 3: 5 to 6 unethical choices
+                 * 
+                 */
                 else if(UnethicNum <= 6 && UnethicNum > 4){
                     jTextArea1.setText("Profile name: The Critical Thinker.\n" + "Profile description: You are skeptical of how technology is being used. You believe the tech industry needs serious reform to protect people.");
                 }
+                /**Profile 4: 7 to 8 unethical choices
+                 * 
+                 */
                 else if(UnethicNum <= 8 && UnethicNum > 6){
                     jTextArea1.setText("Profile name: The Ethics Watchdog.\n" + "Profile description: You believe technology is causing more harm than good right now. You think strong laws and ethical standards are urgently needed.");
                 }
