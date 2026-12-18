@@ -35,20 +35,16 @@ public class Results extends javax.swing.JFrame {
                 EthicCall.setText("" + EthicNum);
                 UnethicCall.setText("" + UnethicNum);
                 if(UnethicNum <= 2 && UnethicNum > 0){
-                    jLabel4.setText("Profile name: The Tech Optimist.");
-                    jLabel5.setText("Profile description: You see technology as largely a force for good. You tend to trust that companies and developers have good intentions.");
+                    jTextArea1.setText("Profile name: The Tech Optimist.\n" + "Profile description: You see technology as largely a force for good. You tend to trust that companies and developers have good intentions.");
                 }
                 else if(UnethicNum <= 4 && UnethicNum > 2){
-                    jLabel4.setText("Profile name: The Cautious Realist.");
-                    jLabel5.setText("Profile description: You see both the benefits and dangers of technology. You believe progress is good, but needs rules and accountability.");
+                    jTextArea1.setText("Profile name: The Cautious Realist\n." + "Profile description: You see both the benefits and dangers of technology. You believe progress is good, but needs rules and accountability.");
                 }
                 else if(UnethicNum <= 6 && UnethicNum > 4){
-                    jLabel4.setText("Profile name: The Critical Thinker.");
-                    jLabel5.setText("Profile description: You are skeptical of how technology is being used. You believe the tech industry needs serious reform to protect people.");
+                    jTextArea1.setText("Profile name: The Critical Thinker\n." + "Profile description: You are skeptical of how technology is being used. You believe the tech industry needs serious reform to protect people.");
                 }
                 else if(UnethicNum <= 8 && UnethicNum > 6){
-                    jLabel4.setText("Profile name: The Ethics Watchdog.");
-                    jLabel5.setText("Profile description: You believe technology is causing more harm than good right now. You think strong laws and ethical standards are urgently needed.");
+                    jTextArea1.setText("Profile name: The Ethics Watchdog\n." + "Profile description: You believe technology is causing more harm than good right now. You think strong laws and ethical standards are urgently needed.");
                 }
             }
         });
@@ -68,8 +64,8 @@ public class Results extends javax.swing.JFrame {
         UnethicCall = new javax.swing.JLabel();
         jLabel2 = new javax.swing.JLabel();
         jLabel3 = new javax.swing.JLabel();
-        jLabel4 = new javax.swing.JLabel();
-        jLabel5 = new javax.swing.JLabel();
+        jScrollPane1 = new javax.swing.JScrollPane();
+        jTextArea1 = new javax.swing.JTextArea();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
@@ -86,9 +82,11 @@ public class Results extends javax.swing.JFrame {
         jLabel3.setFont(new java.awt.Font("Segoe UI", 0, 24)); // NOI18N
         jLabel3.setText("Ethical");
 
-        jLabel4.setText("jLabel4");
-
-        jLabel5.setText("jLabel5");
+        jTextArea1.setColumns(20);
+        jTextArea1.setLineWrap(true);
+        jTextArea1.setRows(5);
+        jTextArea1.setWrapStyleWord(true);
+        jScrollPane1.setViewportView(jTextArea1);
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
@@ -110,12 +108,8 @@ public class Results extends javax.swing.JFrame {
                                 .addComponent(jLabel3)
                                 .addGap(67, 67, 67)
                                 .addComponent(jLabel2))
-                            .addComponent(EthicCall)))
-                    .addGroup(layout.createSequentialGroup()
-                        .addGap(174, 174, 174)
-                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addComponent(jLabel5)
-                            .addComponent(jLabel4))))
+                            .addComponent(EthicCall)
+                            .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))))
                 .addContainerGap(77, Short.MAX_VALUE))
         );
         layout.setVerticalGroup(
@@ -133,10 +127,8 @@ public class Results extends javax.swing.JFrame {
                     .addComponent(jLabel2)
                     .addComponent(jLabel3))
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(jLabel4)
-                .addGap(18, 18, 18)
-                .addComponent(jLabel5)
-                .addContainerGap(42, Short.MAX_VALUE))
+                .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
 
         pack();
@@ -173,7 +165,7 @@ public class Results extends javax.swing.JFrame {
     private javax.swing.JLabel jLabel1;
     private javax.swing.JLabel jLabel2;
     private javax.swing.JLabel jLabel3;
-    private javax.swing.JLabel jLabel4;
-    private javax.swing.JLabel jLabel5;
+    private javax.swing.JScrollPane jScrollPane1;
+    private javax.swing.JTextArea jTextArea1;
     // End of variables declaration//GEN-END:variables
 }
