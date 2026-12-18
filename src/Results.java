@@ -38,13 +38,13 @@ public class Results extends javax.swing.JFrame {
                     jTextArea1.setText("Profile name: The Tech Optimist.\n" + "Profile description: You see technology as largely a force for good. You tend to trust that companies and developers have good intentions.");
                 }
                 else if(UnethicNum <= 4 && UnethicNum > 2){
-                    jTextArea1.setText("Profile name: The Cautious Realist\n." + "Profile description: You see both the benefits and dangers of technology. You believe progress is good, but needs rules and accountability.");
+                    jTextArea1.setText("Profile name: The Cautious Realist.\n" + "Profile description: You see both the benefits and dangers of technology. You believe progress is good, but needs rules and accountability.");
                 }
                 else if(UnethicNum <= 6 && UnethicNum > 4){
-                    jTextArea1.setText("Profile name: The Critical Thinker\n." + "Profile description: You are skeptical of how technology is being used. You believe the tech industry needs serious reform to protect people.");
+                    jTextArea1.setText("Profile name: The Critical Thinker.\n" + "Profile description: You are skeptical of how technology is being used. You believe the tech industry needs serious reform to protect people.");
                 }
                 else if(UnethicNum <= 8 && UnethicNum > 6){
-                    jTextArea1.setText("Profile name: The Ethics Watchdog\n." + "Profile description: You believe technology is causing more harm than good right now. You think strong laws and ethical standards are urgently needed.");
+                    jTextArea1.setText("Profile name: The Ethics Watchdog.\n" + "Profile description: You believe technology is causing more harm than good right now. You think strong laws and ethical standards are urgently needed.");
                 }
             }
         });
