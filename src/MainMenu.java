@@ -12,7 +12,7 @@
         import java.io.IOException;
 public class MainMenu extends javax.swing.JFrame {
     
-}
+
     public static EthicsCase[] cases = new EthicsCase[8];
     
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(MainMenu.class.getName());
@@ -22,72 +22,30 @@ public class MainMenu extends javax.swing.JFrame {
      */
     
         public MainMenu() {
-        
-   try {
-    Scanner fileInput = new Scanner(new File("EachEthicsCase"));
-    int i = 0;
-    while ( fileInput.hasNext () ) {
-        String output = fileInput.nextLine();
-        String [] info = output.split(",");
-    if(info[0].equals("Privacy")){
-        cases [i] = new PrivacyCase(info[1],info[2],info[3]);
-    } else if(info[0].equals("Algorithm")){
-        cases [i] = new AlgorithmCase(info[1],info[2],info[3]);
-    } else if(info[0].equals("Misinformation")){
-        cases [i] = new MisinformationCase(info[1],info[2],info[3]);
-    } else if (info[0].equals("Intellectual Property")){
-        cases [i] = new IntellectualPropertyCase(info[1],info[2],info[3]);
-    }
-        i++;   
-    } 
-    fileInput.close();
-    } catch ( IOException ioException ) {
-        System.err.println( "Java Exception: " + ioException);
-    }
+            initComponents();
+            try {
+             Scanner fileInput = new Scanner(new File("EachEthicsCase"));
+             int i = 0;
+             while ( fileInput.hasNext () ) {
+                 String output = fileInput.nextLine();
+                 String [] info = output.split(",");
+                 if(info[0].equals("Privacy")){
+                     cases [i] = new PrivacyCase(info[1],info[2],info[3]);
+                 } else if(info[0].equals("Algorithm")){
+                     cases [i] = new AlgorithmCase(info[1],info[2],info[3]);
+                 } else if(info[0].equals("Misinformation")){
+                     cases [i] = new MisinformationCase(info[1],info[2],info[3]);
+                 } else if (info[0].equals("Intellectual Property")){
+                     cases [i] = new IntellectualPropertyCase(info[1],info[2],info[3]);
+                 }
+                 i++;   
+             } 
+             fileInput.close();
+             } catch ( IOException ioException ) {
+                 System.err.println( "Java Exception: " + ioException);
+             }
     
- 
-    
-        cases[0] = new PrivacyCase(
-        "The Always-On Microphone",
-        "A smart speaker company recorded household conversations even when the device was not activated. Employees reviewed the recordings.",
-        "audio recordings"
-        );
-        cases[1] = new AlgorithmCase(
-        "The Biased Hiring Bot",
-        "A tech company's AI screening tool ranked male applicants higher than equally qualified female applicants.",
-        "gender bias"
-        );
-        cases [2] = new MisinformationCase(
-        "The Deepfake Politician",
-        "A deepfake video of a candidate saying things they never said spread widely online during an election before being identified as fake.",
-        "deepfake video"
-        );
-        cases [3] = new IntellectualPropertyCase (
-        "AI Trained on Artist Work",
-        "An AI image generator was trained on millions of artworks scraped without permission. Artists receive no credit or payment.",
-        "AI-generated art"
-        );
-        cases[4] = new MisinformationCase(
-        "Fake celebrity advertisement",
-        "A company utilizes AI to create videos of celebrities promoting a product they have never used.",
-        "Deepfake advertisement"
-        );
-        cases[5] = new PrivacyCase(
-        "Account problem in public",
-        "People might mistakenly think that turning off the monitor signs them out of their account, but in reality it doesn't. If this appears in public, people's account privacy will be exposed.",
-        "Personal Privacy"
-        );
-        cases[6] = new IntellectualPropertyCase(
-        "Unreleased Movie Streamer",
-        "An undercover streamer hacked in into Marvel Studios and stole a movie and streamed an unreleased movie that hasn't been set in theathers to society on social media without permission and Marvel is losing billions of dollars.",
-        "Movie Theft"
-        );
-        cases[7] = new AlgorithmCase(
-        "The biased scholarship bot",
-        "An AI scholarship tool prioritized white students over minority students despite having identical grades and academic achievements.",
-        "Racial bias"
-        );
-    }
+        }
 
     /**
      * This method is called from within the constructor to initialize the form.
