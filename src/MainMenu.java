@@ -10,6 +10,7 @@
         import java.io.File;
         import java.util.Scanner;
         import java.io.IOException;
+        import java.io.PrintWriter;
 public class MainMenu extends javax.swing.JFrame {
     
 
@@ -44,9 +45,26 @@ public class MainMenu extends javax.swing.JFrame {
              } catch ( IOException ioException ) {
                  System.err.println( "Java Exception: " + ioException);
              }
-    
+            
         }
 
+        public static void saveVerdict(){
+            try {
+                PrintWriter output = new PrintWriter("Verdict.txt");
+                int i=0;
+                while (i < cases.length){
+                    output.println(cases[i].getCaseTitle());
+                    output.println(cases[i].verdict.getStudentVerdict());
+                    output.println(cases[i].verdict.getReason());
+                    
+                    i++;
+                }
+                output.close();
+                
+            } catch ( IOException ioException ) {
+                 System.err.println( "Java Exception: " + ioException);
+             }
+        }
     /**
      * This method is called from within the constructor to initialize the form.
      * WARNING: Do NOT modify this code. The content of this method is always
